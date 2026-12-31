@@ -9,6 +9,8 @@
 
   {%- for post in page.posts.toArray() %}
     {{ partial('_macro/post.njk', {post: post, is_index: true}) }}
+  {%- else %}
+    <p>{{ _p('counter.archive_posts', 0) }}</p>
   {%- endfor %}
 
   {%- include '_partials/pagination.njk' -%}
